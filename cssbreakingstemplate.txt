@@ -1,0 +1,53 @@
+/* --- Base Container Styles --- */
+.service-container {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* --- Bootstrap Breakpoints --- */
+
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query for `xs` since this is the default in Bootstrap (Mobile First) */
+.service-section { padding: 20px 0; }
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .service-container { max-width: 540px; }
+    .service-section { padding: 30px 0; }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .service-container { max-width: 720px; }
+    
+    /* Good for 2-column card layouts */
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .service-container { max-width: 960px; }
+    
+    /* Transition to 4-column layout for your "Why Choose Us" cards */
+    .card-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .service-container { max-width: 1140px; }
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    .service-container { max-width: 1320px; }
+}
