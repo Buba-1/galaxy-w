@@ -35,7 +35,8 @@
   }
 
   .added-scroll-content {
-    animation: none !important; /* Turn off the auto-scroll */
+     /* Turn off the auto-scroll  animation: none !important; */
+    animation: scroll-loop 20s linear infinite;
   }
 
   .added-scroll-content img {
